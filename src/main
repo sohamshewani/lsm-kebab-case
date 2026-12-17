@@ -1,0 +1,13 @@
+#!/bin/sh
+#!/usr/bin/env bash
+
+# This is the main entrypoint for the application
+
+. ./include/core.h
+
+main() {
+	echo 'Hello from lsm-kebab-case'
+	# Add application logic here
+}
+
+main

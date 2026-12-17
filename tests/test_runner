@@ -1,0 +1,10 @@
+#!/bin/sh
+#!/usr/bin/env bash
+
+set -e
+
+# Run unit tests
+make test_unit
+
+# Run integration tests
+make test_integration
